@@ -1,9 +1,6 @@
-Ronincod3/Ronincod3
-====================
-
 <div align="center">
 
-# 👋 Ronin - CEO @ Werank Agency
+# 👋 Werank Agency
 
 ![Werank Agency](https://img.shields.io/badge/Werank%20Agency-4CAF50?style=for-the-badge&logo=next.js&logoColor=white)
 ![AI Powered Sites](https://img.shields.io/badge/AI%20Powered%20Sites-F0B90B?style=for-the-badge&logo=react&logoColor=white)
@@ -67,5 +64,5 @@ Ronincod3/Ronincod3
 **📧 info@werankagency.com** • 
 
 <div align="center">
-<img src="https://komarev.com/ghpvc/?username=Ronincod3&label=Profile%20views&color=0e75b6&style=flat" alt="Profile Views" />
+<img src="https://komarev.com/ghpvc/?username=werank-agency&label=Profile%20views&color=0e75b6&style=flat" alt="Profile Views" />
 </div>
